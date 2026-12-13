@@ -25,6 +25,15 @@ sites:
     expectedStatusCodes: [200]
     headers:
       - "X-Healthcheck-Token: $HEALTHCHECK_TOKEN"
+  # Our own AI (triviaties plans/ai-engine-2026-12-10.md, section 8). The API
+  # answers 503 only after two probes in a row found no AI provider working,
+  # and 200 with "ok", "degraded" or "unknown" otherwise; the body names no
+  # provider. Informational, not a promised service level.
+  - name: Triviaties AI features
+    url: https://api.triviaties.com/healthz/ai/
+    expectedStatusCodes: [200]
+    headers:
+      - "X-Healthcheck-Token: $HEALTHCHECK_TOKEN"
 
 status-website:
   cname: status.triviaties.com
