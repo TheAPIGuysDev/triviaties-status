@@ -86,5 +86,23 @@
       "2026-06-06": 25,
       "2026-10-21": 18
     }
+  },
+  {
+    "name": "Triviaties AI features",
+    "url": "https://api.triviaties.com/healthz/ai/",
+    "icon": "https://icons.duckduckgo.com/ip3/api.triviaties.com.ico",
+    "slug": "triviaties-ai-features",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {}
   }
 ]
